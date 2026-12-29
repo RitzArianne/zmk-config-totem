@@ -21,7 +21,7 @@
 if SHIELD_TOTEM_DONGLE
 
 # Max 16 characters in keyboard name
-config ZMK_TOTEM
+config ZMK_KEYBOARD_NAME
     default "TOTEM"
 
 config ZMK_SPLIT_ROLE_CENTRAL
