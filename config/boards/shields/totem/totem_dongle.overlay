@@ -1,11 +1,8 @@
-#include <dt-bindings/zmk/matrix_transform.h>
-/*
- * Copyright (c) 2022 The ZMK Contributors
- *
- * SPDX-License-Identifier: MIT
- */
-
 #include "totem.dtsi"
+
+&kscan0 {
+    status = "disabled";
+};
 
 / {
     chosen {
@@ -20,3 +17,4 @@
         events = <0>;
     };
 };
+
